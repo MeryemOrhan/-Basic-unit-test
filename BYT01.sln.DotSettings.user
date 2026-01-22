@@ -3,5 +3,9 @@
   &lt;Or&gt;
     &lt;Project Location="/Users/meryemorhan/RiderProjects/BYT01/BYT01.Tests" Presentation="&amp;lt;BYT01.Tests&amp;gt;" /&gt;
     &lt;ProjectFile&gt;F479023E-F028-42F4-B77B-E49C040960FC/f:CalculatorTests.cs&lt;/ProjectFile&gt;
+    &lt;TestAncestor&gt;
+      &lt;TestId&gt;NUnit3x::C44EE49E-595B-423E-8506-6165A4F736B1::net8.0::BYT01.Tests.CubeTests&lt;/TestId&gt;
+    &lt;/TestAncestor&gt;
+    &lt;Project Location="/Users/meryemorhan/RiderProjects/BYT-Project/-Basic-unit-test/BYT01.Tests" Presentation="&amp;lt;BYT01.Tests&amp;gt;" /&gt;
   &lt;/Or&gt;
 &lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>

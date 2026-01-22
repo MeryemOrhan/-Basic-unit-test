@@ -28,5 +28,30 @@ namespace BYT01.Tests
         {
             Assert.That(() => new Sphere(-5), Throws.TypeOf<ArgumentException>());
         }
+
+        [Test]
+        public void Sphere_Area_IsGreater_Than_Volume_For_Small_Radius()
+        {
+            var sphere = new Sphere(1);
+
+            Assert.That(
+                sphere.CalculateArea(),
+                Is.GreaterThan(sphere.CalculateVolume())
+            );
+        }
+
+        [Test]
+        public void Sphere_Volume_IsAlways_Positive()
+        {
+            var sphere = new Sphere(0.5);
+            Assert.That(sphere.CalculateVolume(), Is.GreaterThan(0));
+        }
+
+        [Test]
+        public void Sphere_Implements_IShape()
+        {
+            IShape shape = new Sphere(3);
+            Assert.That(shape.CalculateArea(), Is.EqualTo(113.10).Within(0.01));
+        }
     }
 }
